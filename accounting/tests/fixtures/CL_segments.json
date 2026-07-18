@@ -1,0 +1,253 @@
+{
+  "cik": 21665,
+  "accession": "0000021665-26-000006",
+  "filed": "2026-02-23",
+  "r_file": "R100.htm",
+  "short_name": "Segment Information - Schedule of Net Sales and Operating Profit by Segment (Details)",
+  "unit": "USD",
+  "headers": [
+    "Dec. 31, 2025",
+    "Dec. 31, 2024",
+    "Dec. 31, 2023"
+  ],
+  "period_label": "Dec. 31, 2025",
+  "groups": [
+    {
+      "label": "Total (consolidated)",
+      "axis": null,
+      "member": null,
+      "figures": {
+        "Net sales": 20382.0,
+        "Cost of sales": 8131.0,
+        "Selling, general and administrative expenses": 7903.0,
+        "Operating profit": 3306.0,
+        "Capital expenditures": 564.0,
+        "Depreciation and amortization": 630.0,
+        "Total long lived assets 5,191 4,951": 5191.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Total long lived assets 5,191 4,951": "cl:TotalLongLivedAssets"
+      }
+    },
+    {
+      "label": "United States",
+      "axis": "srt:StatementGeographicalAxis",
+      "member": "country:US",
+      "figures": {
+        "Total long lived assets 2,663 2,728": 2663.0
+      },
+      "concepts": {
+        "Total long lived assets 2,663 2,728": "cl:TotalLongLivedAssets"
+      }
+    },
+    {
+      "label": "International",
+      "axis": "srt:StatementGeographicalAxis",
+      "member": "us-gaap:NonUsMember",
+      "figures": {
+        "Total long lived assets 2,528 2,223": 2528.0
+      },
+      "concepts": {
+        "Total long lived assets 2,528 2,223": "cl:TotalLongLivedAssets"
+      }
+    },
+    {
+      "label": "Total Oral, Personal and Home Care | United States",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "cl:OralPersonalAndHomeCareMember",
+      "figures": {
+        "Net sales": 3596.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    {
+      "label": "Pet Nutrition | United States",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "cl:PetNutritionMember",
+      "figures": {
+        "Net sales": 3062.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    {
+      "label": "Operating Segments | Total Oral, Personal and Home Care",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 15769.0,
+        "Operating profit": 3959.0,
+        "Capital expenditures": 361.0,
+        "Depreciation and amortization": 385.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Operating Segments | Total Oral, Personal and Home Care | North America",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 4045.0,
+        "Cost of sales": 1589.0,
+        "Selling, general and administrative expenses": 1626.0,
+        "Other": 47.0,
+        "Operating profit": 784.0,
+        "Capital expenditures": 65.0,
+        "Depreciation and amortization": 123.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other": "us-gaap:OtherCostAndExpenseOperating",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Operating Segments | Total Oral, Personal and Home Care | Latin America",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 4776.0,
+        "Cost of sales": 2107.0,
+        "Selling, general and administrative expenses": 1268.0,
+        "Other": -11.0,
+        "Operating profit": 1411.0,
+        "Capital expenditures": 141.0,
+        "Depreciation and amortization": 106.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other": "us-gaap:OtherCostAndExpenseOperating",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Operating Segments | Total Oral, Personal and Home Care | Europe",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 2962.0,
+        "Cost of sales": 1099.0,
+        "Selling, general and administrative expenses": 1087.0,
+        "Other": 28.0,
+        "Operating profit": 748.0,
+        "Capital expenditures": 63.0,
+        "Depreciation and amortization": 66.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other": "us-gaap:OtherCostAndExpenseOperating",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Operating Segments | Total Oral, Personal and Home Care | Asia Pacific",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 2814.0,
+        "Cost of sales": 1067.0,
+        "Selling, general and administrative expenses": 1013.0,
+        "Other": -27.0,
+        "Operating profit": 760.0,
+        "Capital expenditures": 80.0,
+        "Depreciation and amortization": 80.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other": "us-gaap:OtherCostAndExpenseOperating",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Operating Segments | Total Oral, Personal and Home Care | Africa/Eurasia",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 1172.0,
+        "Cost of sales": 465.0,
+        "Selling, general and administrative expenses": 436.0,
+        "Other": 16.0,
+        "Operating profit": 255.0,
+        "Capital expenditures": 12.0,
+        "Depreciation and amortization": 10.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other": "us-gaap:OtherCostAndExpenseOperating",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Operating Segments | Pet Nutrition",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:OperatingSegmentsMember",
+      "figures": {
+        "Net sales": 4613.0,
+        "Cost of sales": 1818.0,
+        "Selling, general and administrative expenses": 1717.0,
+        "Other": 14.0,
+        "Operating profit": 1064.0,
+        "Capital expenditures": 88.0,
+        "Depreciation and amortization": 144.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Cost of sales": "us-gaap:CostOfRevenue",
+        "Selling, general and administrative expenses": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other": "us-gaap:OtherCostAndExpenseOperating",
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    {
+      "label": "Corporate",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:CorporateNonSegmentMember",
+      "figures": {
+        "Operating profit": -1717.0,
+        "Capital expenditures": 115.0,
+        "Depreciation and amortization": 101.0
+      },
+      "concepts": {
+        "Operating profit": "us-gaap:OperatingIncomeLoss",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>A02 Decision Record: P&G vs Colgate-Palmolive Segment Comparability</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; color: #1d2939; background: #fff;
+         max-width: 880px; margin: 2rem auto; padding: 0 1.5rem; line-height: 1.5; }
+  h1 { font-size: 1.5rem; margin-bottom: 0.15rem; }
+  h2 { font-size: 1.05rem; margin-top: 2rem; border-bottom: 1px solid #d0d5dd; padding-bottom: 0.3rem; }
+  .subtitle { color: #475467; font-size: 0.95rem; margin-top: 0; }
+  .meta { font-size: 0.82rem; color: #667085; margin-bottom: 1rem; }
+  .question { background: #f9fafb; border: 1px solid #d0d5dd; border-radius: 6px;
+               padding: 1rem 1.2rem; margin: 1rem 0; }
+  .question .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+                       color: #667085; margin-bottom: 0.3rem; }
+  .answer { font-weight: bold; font-size: 1.05rem; }
+  .answer .outcome { padding: 0.15rem 0.5rem; border-radius: 4px; color: #fff;
+                       font-size: 0.85rem; margin-right: 0.5rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.75rem 0; }
+  th { text-align: left; background: #f2f4f7; padding: 0.5rem 0.6rem; font-size: 0.75rem;
+        text-transform: uppercase; letter-spacing: 0.03em; color: #475467; border-bottom: 1px solid #d0d5dd; }
+  td { padding: 0.55rem 0.6rem; border-bottom: 1px solid #eaecf0; vertical-align: top; }
+  td.num { text-align: right; white-space: nowrap; }
+  td.prov { font-family: Consolas, monospace; font-size: 0.72rem; color: #667085; }
+  .sev { color: #fff; padding: 0.1rem 0.5rem; border-radius: 4px; font-size: 0.72rem;
+          font-weight: bold; letter-spacing: 0.03em; }
+  .sign { margin-top: 2.2rem; border-top: 2px solid #1d2939; padding-top: 1rem; }
+  .sign table { font-size: 0.9rem; }
+  .sign td { border-bottom: none; padding: 0.9rem 0.6rem; }
+  .sign .line { border-bottom: 1px solid #1d2939; display: inline-block; min-width: 260px; }
+  .footer { margin-top: 1.5rem; font-size: 0.75rem; color: #98a2b3; }
+</style></head>
+<body>
+
+<h1>Context Graph Decision Record</h1>
+<p class="subtitle">Procter &amp; Gamble vs. Colgate-Palmolive: segment comparability assessment</p>
+<p class="meta">Generated 2026-07-18 21:24 UTC &middot; accounting-automation-lab / A02_context_graph &middot;
+   prepared by A02 Context Graph Agent</p>
+
+<div class="question">
+  <div class="label">Decision question</div>
+  Can these two companies be compared segment-to-segment for a lending / investment memo?
+  <div class="label" style="margin-top:0.8rem;">Answer</div>
+  <div class="answer">
+    <span class="outcome" style="background:#b54708">REVIEW</span>
+    Comparable only at an aggregated level, and only with the caveats below attached.
+    P&amp;G's five product-line segments and Colgate's six segments (five geographies plus Pet
+    Nutrition) do not map 1:1. The only fair comparison is P&amp;G's three overlapping product
+    segments against Colgate's own disclosed Oral, Personal &amp; Home Care rollup.
+  </div>
+</div>
+
+<h2>Evidence</h2>
+<table>
+  <tr><th>Segment</th><th>Net sales</th><th>Segment profit</th><th>Margin</th><th>Provenance</th></tr>
+  <tr>
+      <td>PG Health Care (competes with CL below)</td>
+      <td class="num">$11,998M</td>
+      <td class="num">$3,149M (EARNINGS BEFORE INCOME TAXES)</td>
+      <td class="num">26.2%</td>
+      <td class="prov">us-gaap:Revenues / us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest<br>axis us-gaap:StatementBusinessSegmentsAxis, member pg:HealthCareSegmentMember<br>accession 0000080424-25-000076, filed 2025-08-04</td>
+    </tr><tr>
+      <td>PG Fabric & Home Care (competes with CL below)</td>
+      <td class="num">$29,617M</td>
+      <td class="num">$7,459M (EARNINGS BEFORE INCOME TAXES)</td>
+      <td class="num">25.2%</td>
+      <td class="prov">us-gaap:Revenues / us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest<br>axis us-gaap:StatementBusinessSegmentsAxis, member pg:FabricHomeCareSegmentMember<br>accession 0000080424-25-000076, filed 2025-08-04</td>
+    </tr><tr>
+      <td>PG Beauty (competes with CL below)</td>
+      <td class="num">$14,964M</td>
+      <td class="num">$3,454M (EARNINGS BEFORE INCOME TAXES)</td>
+      <td class="num">23.1%</td>
+      <td class="prov">us-gaap:Revenues / us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest<br>axis us-gaap:StatementBusinessSegmentsAxis, member pg:BeautySegmentMember<br>accession 0000080424-25-000076, filed 2025-08-04</td>
+    </tr><tr>
+      <td>CL Oral, Personal & Home Care (aggregate: disclosed rollup, the CL-side counterpart to the three PG rows above)</td>
+      <td class="num">$15,769M</td>
+      <td class="num">$3,959M (Operating profit)</td>
+      <td class="num">25.1%</td>
+      <td class="prov">us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax / us-gaap:OperatingIncomeLoss<br>axis srt:ConsolidationItemsAxis, member us-gaap:OperatingSegmentsMember<br>accession 0000021665-26-000006, filed 2026-02-23</td>
+    </tr><tr>
+      <td>PG Grooming (no CL counterpart)</td>
+      <td class="num">$6,662M</td>
+      <td class="num">$1,952M (EARNINGS BEFORE INCOME TAXES)</td>
+      <td class="num">29.3%</td>
+      <td class="prov">us-gaap:Revenues / us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest<br>axis us-gaap:StatementBusinessSegmentsAxis, member pg:GroomingSegmentMember<br>accession 0000080424-25-000076, filed 2025-08-04</td>
+    </tr><tr>
+      <td>PG Baby, Feminine & Family Care (no CL counterpart)</td>
+      <td class="num">$20,248M</td>
+      <td class="num">$5,214M (EARNINGS BEFORE INCOME TAXES)</td>
+      <td class="num">25.8%</td>
+      <td class="prov">us-gaap:Revenues / us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest<br>axis us-gaap:StatementBusinessSegmentsAxis, member pg:BabyFeminineFamilyCareSegmentMember<br>accession 0000080424-25-000076, filed 2025-08-04</td>
+    </tr><tr>
+      <td>CL Pet Nutrition (no PG counterpart)</td>
+      <td class="num">$4,613M</td>
+      <td class="num">$1,064M (Operating profit)</td>
+      <td class="num">23.1%</td>
+      <td class="prov">us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax / us-gaap:OperatingIncomeLoss<br>axis srt:ConsolidationItemsAxis, member us-gaap:OperatingSegmentsMember<br>accession 0000021665-26-000006, filed 2026-02-23</td>
+    </tr>
+</table>
+
+<h2>Policies fired</h2>
+<table>
+  <tr><th>Policy</th><th>Severity</th><th>Finding</th><th>Source</th></tr>
+  <tr>
+      <td>provenance-required</td>
+      <td><span class="sev" style="background:#667085">BLOCK</span></td>
+      <td>no finding, passed clean</td>
+      <td class="prov">F04 / COSO AI internal-control guidance</td>
+    </tr><tr>
+      <td>fiscal-alignment</td>
+      <td><span class="sev" style="background:#b54708">REVIEW</span></td>
+      <td>fiscal year-ends differ (2025-06-30, 2025-12-31) - 'same FY' spans different twelve-month windows</td>
+      <td class="prov">F12 / comparability doctrine</td>
+    </tr><tr>
+      <td>segment-basis-alignment</td>
+      <td><span class="sev" style="background:#b54708">REVIEW</span></td>
+      <td>segment bases differ (PG=product-line vs CL=geographic + one product line) - no 1:1 segment mapping exists; compare against a disclosed rollup instead</td>
+      <td class="prov">A02 / segment comparability</td>
+    </tr><tr>
+      <td>segment-measure-alignment</td>
+      <td><span class="sev" style="background:#b54708">REVIEW</span></td>
+      <td>segment bottom lines differ (PG=EARNINGS BEFORE INCOME TAXES, CL=Operating profit) - margins computed from each are not the same economic measure</td>
+      <td class="prov">A02 / segment comparability</td>
+    </tr>
+</table>
+<p style="font-size:0.85rem;">Routing outcome: <strong>REVIEW</strong>:
+   proceeds only through human review.</p>
+
+<div class="sign">
+  <table>
+    <tr><td style="width:45%;">Prepared by</td><td><span class="line">A02 Context Graph Agent</span></td></tr>
+    <tr><td>Basis</td><td>Evidence and policy findings listed above, drawn from SEC EDGAR
+        accessions 0000080424-25-000076 (P&amp;G) and 0000021665-26-000006 (Colgate)</td></tr>
+    <tr><td>Reviewed &amp; approved by</td><td><span class="line">&nbsp;</span></td></tr>
+    <tr><td>Date</td><td><span class="line">&nbsp;</span></td></tr>
+  </table>
+</div>
+
+<p class="footer">Data: SEC EDGAR (data.sec.gov), fetched via
+   accounting_primitives.edgar. This record is a decision-support artifact,
+   not investment or lending advice.</p>
+
+</body></html>

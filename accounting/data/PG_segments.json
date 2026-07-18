@@ -1,0 +1,194 @@
+{
+  "cik": 80424,
+  "accession": "0000080424-25-000076",
+  "filed": "2025-08-04",
+  "r_file": "R47.htm",
+  "short_name": "SEGMENT INFORMATION - Segment Results (Details)",
+  "unit": "USD",
+  "headers": [
+    "Sep. 30, 2024",
+    "Jun. 30, 2025",
+    "Jun. 30, 2024",
+    "Jun. 30, 2023"
+  ],
+  "period_label": "Jun. 30, 2025",
+  "groups": [
+    {
+      "label": "Total (consolidated)",
+      "axis": null,
+      "member": null,
+      "figures": {
+        "Net sales": 84284.0,
+        "Cost of products sold": -41164.0,
+        "Selling, general and administrative expense": -22669.0,
+        "Other segment items": -284.0,
+        "EARNINGS BEFORE INCOME TAXES": 20167.0,
+        "Net earnings": 16065.0,
+        "Depreciation and amortization": 2847.0,
+        "Capital expenditures": 3773.0,
+        "Foreign currency translation losses non-cash charge": 752.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+        "Foreign currency translation losses non-cash charge": "us-gaap:RestructuringReserveTranslationAdjustment"
+      }
+    },
+    {
+      "label": "Corporate",
+      "axis": "srt:ConsolidationItemsAxis",
+      "member": "us-gaap:CorporateNonSegmentMember",
+      "figures": {
+        "Net sales": 794.0,
+        "Cost of products sold": -1118.0,
+        "Selling, general and administrative expense": -443.0,
+        "Other segment items": -294.0,
+        "EARNINGS BEFORE INCOME TAXES": -1061.0,
+        "Net earnings": -527.0,
+        "Depreciation and amortization": 200.0,
+        "Capital expenditures": 180.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets"
+      }
+    },
+    {
+      "label": "Beauty | Operating Segments",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "pg:BeautySegmentMember",
+      "figures": {
+        "Net sales": 14964.0,
+        "Cost of products sold": -5822.0,
+        "Selling, general and administrative expense": -5687.0,
+        "Other segment items": -1.0,
+        "EARNINGS BEFORE INCOME TAXES": 3454.0,
+        "Net earnings": 2715.0,
+        "Depreciation and amortization": 399.0,
+        "Capital expenditures": 328.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets"
+      }
+    },
+    {
+      "label": "Grooming | Operating Segments",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "pg:GroomingSegmentMember",
+      "figures": {
+        "Net sales": 6662.0,
+        "Cost of products sold": -2675.0,
+        "Selling, general and administrative expense": -2036.0,
+        "Other segment items": 0.0,
+        "EARNINGS BEFORE INCOME TAXES": 1952.0,
+        "Net earnings": 1577.0,
+        "Depreciation and amortization": 313.0,
+        "Capital expenditures": 451.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets"
+      }
+    },
+    {
+      "label": "Health Care | Operating Segments",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "pg:HealthCareSegmentMember",
+      "figures": {
+        "Net sales": 11998.0,
+        "Cost of products sold": -4974.0,
+        "Selling, general and administrative expense": -3886.0,
+        "Other segment items": 10.0,
+        "EARNINGS BEFORE INCOME TAXES": 3149.0,
+        "Net earnings": 2440.0,
+        "Depreciation and amortization": 397.0,
+        "Capital expenditures": 526.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets"
+      }
+    },
+    {
+      "label": "Fabric & Home Care | Operating Segments",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "pg:FabricHomeCareSegmentMember",
+      "figures": {
+        "Net sales": 29617.0,
+        "Cost of products sold": -15650.0,
+        "Selling, general and administrative expense": -6509.0,
+        "Other segment items": 1.0,
+        "EARNINGS BEFORE INCOME TAXES": 7459.0,
+        "Net earnings": 5848.0,
+        "Depreciation and amortization": 723.0,
+        "Capital expenditures": 1208.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets"
+      }
+    },
+    {
+      "label": "Baby, Feminine & Family Care | Operating Segments",
+      "axis": "us-gaap:StatementBusinessSegmentsAxis",
+      "member": "pg:BabyFeminineFamilyCareSegmentMember",
+      "figures": {
+        "Net sales": 20248.0,
+        "Cost of products sold": -10926.0,
+        "Selling, general and administrative expense": -4108.0,
+        "Other segment items": 0.0,
+        "EARNINGS BEFORE INCOME TAXES": 5214.0,
+        "Net earnings": 4013.0,
+        "Depreciation and amortization": 814.0,
+        "Capital expenditures": 1080.0
+      },
+      "concepts": {
+        "Net sales": "us-gaap:Revenues",
+        "Cost of products sold": "us-gaap:CostOfGoodsAndServicesSold",
+        "Selling, general and administrative expense": "us-gaap:SellingGeneralAndAdministrativeExpense",
+        "Other segment items": "us-gaap:SegmentReportingOtherItemAmount",
+        "EARNINGS BEFORE INCOME TAXES": "us-gaap:IncomeLossIncludingPortionAttributableToNoncontrollingInterest",
+        "Net earnings": "us-gaap:ProfitLoss",
+        "Depreciation and amortization": "us-gaap:DepreciationDepletionAndAmortization",
+        "Capital expenditures": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets"
+      }
+    }
+  ]
+}
