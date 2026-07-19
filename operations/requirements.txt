@@ -1,0 +1,6 @@
+jupyterlab
+nbclient
+nbformat
+pytest
+matplotlib
+numpy
